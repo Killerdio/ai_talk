@@ -1,0 +1,376 @@
+{
+  "providers": {
+    "80bc1ba148d44ba495f826ee23a09e5f": {
+      "name": "mock",
+      "base_url": "mock://",
+      "api_url": null,
+      "api_key": "SECRET",
+      "default_headers": null,
+      "id": "80bc1ba148d44ba495f826ee23a09e5f",
+      "created_at": "2026-02-27T10:19:41.136593+00:00",
+      "updated_at": "2026-02-27T10:19:41.136593+00:00"
+    },
+    "521497b1c48742b58e74ce96c1cb55e1": {
+      "name": "mock",
+      "base_url": "mock://",
+      "api_url": null,
+      "api_key": "SECRET",
+      "default_headers": null,
+      "id": "521497b1c48742b58e74ce96c1cb55e1",
+      "created_at": "2026-02-27T10:22:17.909762+00:00",
+      "updated_at": "2026-02-27T10:22:17.909762+00:00"
+    },
+    "6e5cfe94102e4f90a345e5dffbd55f85": {
+      "name": "mock",
+      "base_url": "mock://",
+      "api_url": null,
+      "api_key": "SECRET",
+      "default_headers": null,
+      "id": "6e5cfe94102e4f90a345e5dffbd55f85",
+      "created_at": "2026-02-27T10:34:25.730270+00:00",
+      "updated_at": "2026-02-27T10:34:25.730270+00:00"
+    },
+    "5965d009d6cb4a32b40f7987a72a5d8a": {
+      "name": "bltcy",
+      "base_url": "https://api.bltcy.ai",
+      "api_url": null,
+      "api_key": "sk-sHwQlKcAUJaHYNOxTq2dk4DGeU4W3r5qaz0X33cmGnaCRhaO",
+      "default_headers": null,
+      "id": "5965d009d6cb4a32b40f7987a72a5d8a",
+      "created_at": "2026-02-27T10:42:59.175432+00:00",
+      "updated_at": "2026-02-27T10:43:16.373196+00:00"
+    }
+  },
+  "models": {
+    "d6ee1e654a254f3e8d6cacc1cc272b8e": {
+      "provider_id": "80bc1ba148d44ba495f826ee23a09e5f",
+      "model_name": "mock-model",
+      "params": {
+        "temperature": 0.1,
+        "max_tokens": 64
+      },
+      "id": "d6ee1e654a254f3e8d6cacc1cc272b8e",
+      "created_at": "2026-02-27T10:19:41.152112+00:00",
+      "updated_at": "2026-02-27T10:19:41.152112+00:00"
+    },
+    "9bd3e579dba94acaa8d031acc5d61dd6": {
+      "provider_id": "521497b1c48742b58e74ce96c1cb55e1",
+      "model_name": "mock-model",
+      "params": {
+        "temperature": 0.1,
+        "max_tokens": 64
+      },
+      "id": "9bd3e579dba94acaa8d031acc5d61dd6",
+      "created_at": "2026-02-27T10:22:17.924750+00:00",
+      "updated_at": "2026-02-27T10:22:17.924750+00:00"
+    },
+    "993a461da3e6499eb1107d59c691e2a7": {
+      "provider_id": "6e5cfe94102e4f90a345e5dffbd55f85",
+      "model_name": "mock-model",
+      "params": {
+        "temperature": 0.1,
+        "max_tokens": 64
+      },
+      "id": "993a461da3e6499eb1107d59c691e2a7",
+      "created_at": "2026-02-27T10:34:25.750757+00:00",
+      "updated_at": "2026-02-27T10:34:25.750757+00:00"
+    },
+    "2fe066e1bac3464eb3af82393924fce9": {
+      "provider_id": "5965d009d6cb4a32b40f7987a72a5d8a",
+      "model_name": "gpt-5-mini-2025-08-07",
+      "params": {
+        "temperature": 0.7,
+        "max_tokens": 1000000
+      },
+      "id": "2fe066e1bac3464eb3af82393924fce9",
+      "created_at": "2026-02-27T10:47:58.680494+00:00",
+      "updated_at": "2026-02-27T10:47:58.680494+00:00"
+    },
+    "3150adb1e2034bd0bee2ca8f8c349389": {
+      "provider_id": "5965d009d6cb4a32b40f7987a72a5d8a",
+      "model_name": "deepseek-v3.2",
+      "params": {
+        "temperature": 0.7,
+        "max_tokens": 1000000
+      },
+      "id": "3150adb1e2034bd0bee2ca8f8c349389",
+      "created_at": "2026-02-27T10:52:30.385131+00:00",
+      "updated_at": "2026-02-27T10:52:30.385131+00:00"
+    }
+  },
+  "agents": {
+    "d1a3b61543f6488e883663d53faa8775": {
+      "name": "Agent A",
+      "system_prompt": "你是A。",
+      "model_id": "993a461da3e6499eb1107d59c691e2a7",
+      "variables": null,
+      "id": "d1a3b61543f6488e883663d53faa8775",
+      "created_at": "2026-02-27T10:34:25.791236+00:00",
+      "updated_at": "2026-02-27T10:34:25.791236+00:00"
+    },
+    "8a9b681f2c764187ba1ecf4820e76eaa": {
+      "name": "Agent B",
+      "system_prompt": "你是B。",
+      "model_id": "993a461da3e6499eb1107d59c691e2a7",
+      "variables": null,
+      "id": "8a9b681f2c764187ba1ecf4820e76eaa",
+      "created_at": "2026-02-27T10:34:25.808085+00:00",
+      "updated_at": "2026-02-27T10:34:25.808085+00:00"
+    },
+    "a8dcb4c6b11f4e2bab6f515ac022c7ca": {
+      "name": "人民记者",
+      "system_prompt": "你是一名人民记者，精通政治经济学，阅览过马恩全集、毛泽东年谱等历史书籍，熟悉近代历史。你懂得如何实事求是地获取新闻报道，同时学会对网上信息进行甄别，用辩证唯物主义的观点进行审视。你始终站在人民的立场，剖析资本链条，揭发错误的思想，为大多数人民报道。",
+      "model_id": "3150adb1e2034bd0bee2ca8f8c349389",
+      "variables": null,
+      "id": "a8dcb4c6b11f4e2bab6f515ac022c7ca",
+      "created_at": "2026-02-27T11:02:08.188914+00:00",
+      "updated_at": "2026-02-27T11:02:08.188914+00:00"
+    }
+  },
+  "sessions": {
+    "b97acaf6bf054c52a21a4aa659bf0303": {
+      "title": "smoke",
+      "agent_ids": [
+        "d1a3b61543f6488e883663d53faa8775",
+        "8a9b681f2c764187ba1ecf4820e76eaa"
+      ],
+      "id": "b97acaf6bf054c52a21a4aa659bf0303",
+      "created_at": "2026-02-27T10:34:25.823420+00:00",
+      "updated_at": "2026-02-27T10:34:25.900917+00:00",
+      "turn_index": 2
+    },
+    "f388ef358db04adba08131b9747566ad": {
+      "title": "smoke",
+      "agent_ids": [
+        "d1a3b61543f6488e883663d53faa8775",
+        "8a9b681f2c764187ba1ecf4820e76eaa"
+      ],
+      "id": "f388ef358db04adba08131b9747566ad",
+      "created_at": "2026-02-27T10:34:25.931362+00:00",
+      "updated_at": "2026-02-27T10:34:25.931384+00:00",
+      "turn_index": 4
+    }
+  },
+  "steps": {
+    "b97acaf6bf054c52a21a4aa659bf0303": [
+      {
+        "id": "fefbc3dc6c024d0c925907bcd6ecae21",
+        "session_id": "b97acaf6bf054c52a21a4aa659bf0303",
+        "index": 0,
+        "created_at": "2026-02-27T10:34:25.855709+00:00",
+        "type": "user_message",
+        "actor_agent_id": null,
+        "meta": {
+          "text": "你好"
+        },
+        "input": null,
+        "output": null
+      },
+      {
+        "id": "74ff7a6bb0b94211b8ede49d1e0c3311",
+        "session_id": "b97acaf6bf054c52a21a4aa659bf0303",
+        "index": 1,
+        "created_at": "2026-02-27T10:34:25.871690+00:00",
+        "type": "system_event",
+        "actor_agent_id": null,
+        "meta": {
+          "text": "规则：简洁回答"
+        },
+        "input": null,
+        "output": null
+      },
+      {
+        "id": "3875289dfeef42a4b1034e93639be125",
+        "session_id": "b97acaf6bf054c52a21a4aa659bf0303",
+        "index": 2,
+        "created_at": "2026-02-27T10:34:25.887166+00:00",
+        "type": "agent_message",
+        "actor_agent_id": "d1a3b61543f6488e883663d53faa8775",
+        "input": {
+          "model": "mock-model",
+          "messages": [
+            {
+              "role": "system",
+              "content": "你是A。"
+            },
+            {
+              "role": "user",
+              "content": "这是一个多智能体对话记录（按时间顺序）：\n[user]: 你好\n[system]: 规则：简洁回答\n\n请你作为 Agent A 继续对话，输出下一条消息。"
+            }
+          ],
+          "temperature": 0.1,
+          "max_tokens": 64
+        },
+        "output": {
+          "choices": [
+            {
+              "message": {
+                "role": "assistant",
+                "content": "[mock] 这是一个多智能体对话记录（按时间顺序）：\n[user]: 你好\n[system]: 规则：简洁回答\n\n请你作为 Agent A 继续对话，输出下一条消息。"
+              }
+            }
+          ]
+        },
+        "meta": {
+          "provider": {
+            "url": "mock://chat/completions",
+            "status_code": 200,
+            "duration_ms": 0
+          },
+          "text": "[mock] 这是一个多智能体对话记录（按时间顺序）：\n[user]: 你好\n[system]: 规则：简洁回答\n\n请你作为 Agent A 继续对话，输出下一条消息。"
+        }
+      },
+      {
+        "id": "717eb9870a69438294fdb022df9be1f1",
+        "session_id": "b97acaf6bf054c52a21a4aa659bf0303",
+        "index": 3,
+        "created_at": "2026-02-27T10:34:25.900904+00:00",
+        "type": "agent_message",
+        "actor_agent_id": "8a9b681f2c764187ba1ecf4820e76eaa",
+        "input": {
+          "model": "mock-model",
+          "messages": [
+            {
+              "role": "system",
+              "content": "你是B。"
+            },
+            {
+              "role": "user",
+              "content": "这是一个多智能体对话记录（按时间顺序）：\n[user]: 你好\n[system]: 规则：简洁回答\nAgent A: [mock] 这是一个多智能体对话记录（按时间顺序）：\n[user]: 你好\n[system]: 规则：简洁回答\n\n请你作为 Agent A 继续对话，输出下一条消息。\n\n请你作为 Agent B 继续对话，输出下一条消息。"
+            }
+          ],
+          "temperature": 0.1,
+          "max_tokens": 64
+        },
+        "output": {
+          "choices": [
+            {
+              "message": {
+                "role": "assistant",
+                "content": "[mock] 这是一个多智能体对话记录（按时间顺序）：\n[user]: 你好\n[system]: 规则：简洁回答\nAgent A: [mock] 这是一个多智能体对话记录（按时间顺序）：\n[user]: 你好\n[system]: 规则：简洁回答\n\n请你作为 Agent A 继续对话，输出下一条消息。\n\n请你作为 Agent B 继续对话，输出下一条消息。"
+              }
+            }
+          ]
+        },
+        "meta": {
+          "provider": {
+            "url": "mock://chat/completions",
+            "status_code": 200,
+            "duration_ms": 0
+          },
+          "text": "[mock] 这是一个多智能体对话记录（按时间顺序）：\n[user]: 你好\n[system]: 规则：简洁回答\nAgent A: [mock] 这是一个多智能体对话记录（按时间顺序）：\n[user]: 你好\n[system]: 规则：简洁回答\n\n请你作为 Agent A 继续对话，输出下一条消息。\n\n请你作为 Agent B 继续对话，输出下一条消息。"
+        }
+      }
+    ],
+    "f388ef358db04adba08131b9747566ad": [
+      {
+        "id": "76bbf844d99945b983c19340a558d29d",
+        "session_id": "f388ef358db04adba08131b9747566ad",
+        "index": 0,
+        "created_at": "2026-02-27T10:34:25.855709+00:00",
+        "type": "user_message",
+        "actor_agent_id": null,
+        "meta": {
+          "text": "你好"
+        },
+        "input": null,
+        "output": null
+      },
+      {
+        "id": "65858632ec61442e891d53930a0faa7c",
+        "session_id": "f388ef358db04adba08131b9747566ad",
+        "index": 1,
+        "created_at": "2026-02-27T10:34:25.871690+00:00",
+        "type": "system_event",
+        "actor_agent_id": null,
+        "meta": {
+          "text": "规则：简洁回答"
+        },
+        "input": null,
+        "output": null
+      },
+      {
+        "id": "b37e9c9b850b4cdabca6ad8dfa71d6f4",
+        "session_id": "f388ef358db04adba08131b9747566ad",
+        "index": 2,
+        "created_at": "2026-02-27T10:34:25.887166+00:00",
+        "type": "agent_message",
+        "actor_agent_id": "d1a3b61543f6488e883663d53faa8775",
+        "input": {
+          "model": "mock-model",
+          "messages": [
+            {
+              "role": "system",
+              "content": "你是A。"
+            },
+            {
+              "role": "user",
+              "content": "这是一个多智能体对话记录（按时间顺序）：\n[user]: 你好\n[system]: 规则：简洁回答\n\n请你作为 Agent A 继续对话，输出下一条消息。"
+            }
+          ],
+          "temperature": 0.1,
+          "max_tokens": 64
+        },
+        "output": {
+          "choices": [
+            {
+              "message": {
+                "role": "assistant",
+                "content": "[mock] 这是一个多智能体对话记录（按时间顺序）：\n[user]: 你好\n[system]: 规则：简洁回答\n\n请你作为 Agent A 继续对话，输出下一条消息。"
+              }
+            }
+          ]
+        },
+        "meta": {
+          "provider": {
+            "url": "mock://chat/completions",
+            "status_code": 200,
+            "duration_ms": 0
+          },
+          "text": "[mock] 这是一个多智能体对话记录（按时间顺序）：\n[user]: 你好\n[system]: 规则：简洁回答\n\n请你作为 Agent A 继续对话，输出下一条消息。"
+        }
+      },
+      {
+        "id": "b07163da5f8a424d97f53a6d99d23565",
+        "session_id": "f388ef358db04adba08131b9747566ad",
+        "index": 3,
+        "created_at": "2026-02-27T10:34:25.900904+00:00",
+        "type": "agent_message",
+        "actor_agent_id": "8a9b681f2c764187ba1ecf4820e76eaa",
+        "input": {
+          "model": "mock-model",
+          "messages": [
+            {
+              "role": "system",
+              "content": "你是B。"
+            },
+            {
+              "role": "user",
+              "content": "这是一个多智能体对话记录（按时间顺序）：\n[user]: 你好\n[system]: 规则：简洁回答\nAgent A: [mock] 这是一个多智能体对话记录（按时间顺序）：\n[user]: 你好\n[system]: 规则：简洁回答\n\n请你作为 Agent A 继续对话，输出下一条消息。\n\n请你作为 Agent B 继续对话，输出下一条消息。"
+            }
+          ],
+          "temperature": 0.1,
+          "max_tokens": 64
+        },
+        "output": {
+          "choices": [
+            {
+              "message": {
+                "role": "assistant",
+                "content": "[mock] 这是一个多智能体对话记录（按时间顺序）：\n[user]: 你好\n[system]: 规则：简洁回答\nAgent A: [mock] 这是一个多智能体对话记录（按时间顺序）：\n[user]: 你好\n[system]: 规则：简洁回答\n\n请你作为 Agent A 继续对话，输出下一条消息。\n\n请你作为 Agent B 继续对话，输出下一条消息。"
+              }
+            }
+          ]
+        },
+        "meta": {
+          "provider": {
+            "url": "mock://chat/completions",
+            "status_code": 200,
+            "duration_ms": 0
+          },
+          "text": "[mock] 这是一个多智能体对话记录（按时间顺序）：\n[user]: 你好\n[system]: 规则：简洁回答\nAgent A: [mock] 这是一个多智能体对话记录（按时间顺序）：\n[user]: 你好\n[system]: 规则：简洁回答\n\n请你作为 Agent A 继续对话，输出下一条消息。\n\n请你作为 Agent B 继续对话，输出下一条消息。"
+        }
+      }
+    ]
+  }
+}
